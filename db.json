@@ -30,7 +30,7 @@
    "alert": true,
    "alerted": false,
    "createdAt": 1793201960375,
-   "lastCheck": 1796120349057,
+   "lastCheck": 1796123892886,
    "lastError": "Amazon: la tienda ha pedido un captcha; se reintentará en el próximo ciclo · Instant Gaming: no encuentro «Metal Gear Solid Master Collection Vol. 2» para PS5 · Eneba: la ficha no tiene precio ahora mismo (sin vendedores o sin stock) · Impact: no encuentro «Metal Gear Solid Master Collection Vol. 2» para PS5 entre 1 resultados",
    "stores": [
     {
@@ -251,7 +251,7 @@
      "p": 34.99
     },
     {
-     "t": 1796120349057,
+     "t": 1796123892886,
      "p": 40.99
     }
    ],
@@ -319,7 +319,7 @@
    "alert": true,
    "alerted": false,
    "createdAt": 1793184187081,
-   "lastCheck": 1796120395375,
+   "lastCheck": 1796123936334,
    "lastError": "Amazon: la tienda ha pedido un captcha; se reintentará en el próximo ciclo · Instant Gaming: no encuentro «Marvel's Wolverine» para PS5 · MediaMarkt: no encuentro el precio en la página (¿es la ficha de un producto?)",
    "stores": [
     {
@@ -544,7 +544,7 @@
      "p": 40.72
     },
     {
-     "t": 1796120395375,
+     "t": 1796123936334,
      "p": 54.9
     }
    ],
@@ -565,19 +565,19 @@
    "art": "https://images.igdb.com/igdb/image/upload/t_1080p/ar6b5e.jpg",
    "igdb": 168667,
    "ai": {
-    "score": 48,
+    "score": 38,
     "inflado": false,
-    "descuento_real": 0.24,
+    "descuento_real": 0,
     "recomendacion": "ESPERAR_BAJADA",
     "confianza": 0.9,
     "motivos": [
-     "El precio actual de 54,90 € está lejos de tu objetivo de 40,00 €.",
-     "Ayer mismo durante el Black Friday tocó su mínimo histórico de 40,91 €.",
-     "El precio habitual rondaba los 72,00 € antes de la campaña de noviembre, pero acaba de rebotar tras la oferta puntual."
+     "El precio actual de 54,90 € queda lejos de tu objetivo de 40,00 €.",
+     "El juego acaba de subir tras registrar su mínimo de 40,72 € durante la campaña de Black Friday.",
+     "54,90 € es el precio base que ha mantenido en tiendas retail durante las últimas semanas sin oferta especial."
     ],
-    "proxima_bajada": "Podría volver a bajar a unos 40,91 € en el Cyber Monday o en las rebajas de enero de PlayStation.",
+    "proxima_bajada": "Podría volver a rozar los 40,00 € en las rebajas de Navidad o de enero.",
     "price": 54.9,
-    "at": 1795897231206,
+    "at": 1796124057115,
     "model": "gemini-3.8-flash",
     "v": 1
    }
@@ -721,160 +721,10 @@
   "intervalMin": 60
  },
  "stats": {
-  "cycles": 952,
-  "requests": 44139
+  "cycles": 953,
+  "requests": 44181
  },
  "logs": [
-  {
-   "t": 1796078244889,
-   "level": "warn",
-   "src": "Amazon",
-   "msg": "Marvel's Wolverine (PS5): no encuentro el precio en la página (¿es la ficha de un producto?)"
-  },
-  {
-   "t": 1796078244889,
-   "level": "warn",
-   "src": "MediaMarkt",
-   "msg": "Marvel's Wolverine (PS5): no encuentro el precio en la página (¿es la ficha de un producto?)"
-  },
-  {
-   "t": 1796078244889,
-   "level": "info",
-   "src": "Fnac",
-   "msg": "Marvel's Wolverine (PS5): 54.99 € · Marvel: Lobezno PS5"
-  },
-  {
-   "t": 1796078244889,
-   "level": "info",
-   "src": "El Corte Inglés",
-   "msg": "Marvel's Wolverine (PS5): 54.9 € · Marvel Lobezno PlayStation 5"
-  },
-  {
-   "t": 1796078244889,
-   "level": "info",
-   "src": "GAME",
-   "msg": "Marvel's Wolverine (PS5): 59.95 € · Marvel: Lobezno PS5"
-  },
-  {
-   "t": 1796078244889,
-   "level": "info",
-   "src": "Impact",
-   "msg": "Marvel's Wolverine (PS5): 54.9 € · Marvel Wolverine Lobezno PS5"
-  },
-  {
-   "t": 1796078244889,
-   "level": "info",
-   "src": "Chollometro",
-   "msg": "Marvel's Wolverine (PS5): 40.72 € · Marvel's Wolverine PS5 Pal Alemania (Amazon.de · 641°)"
-  },
-  {
-   "t": 1796078244889,
-   "level": "info",
-   "src": "PS Store",
-   "msg": "Marvel's Wolverine (PS5): 59.99 € · Marvel: Lobezno"
-  },
-  {
-   "t": 1796078244889,
-   "level": "info",
-   "src": "parser",
-   "msg": "Marvel's Wolverine: sin cambios (40,72 € en Chollometro) · 45.08 s"
-  },
-  {
-   "t": 1796078245263,
-   "level": "warn",
-   "src": "gemini",
-   "msg": "Metal Gear Solid Master Collection Vol. 2: Deal Index · Cuota de Gemini agotada por ahora; se reintenta en el siguiente ciclo"
-  },
-  {
-   "t": 1796081308819,
-   "level": "info",
-   "src": "cron",
-   "msg": "ciclo #941 · 2 trackers"
-  },
-  {
-   "t": 1796081369519,
-   "level": "warn",
-   "src": "Instant Gaming",
-   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): no encuentro «Metal Gear Solid Master Collection Vol. 2» para PS5"
-  },
-  {
-   "t": 1796081369519,
-   "level": "warn",
-   "src": "Eneba",
-   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): la ficha no tiene precio ahora mismo (sin vendedores o sin stock)"
-  },
-  {
-   "t": 1796081369519,
-   "level": "info",
-   "src": "Amazon",
-   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): 28.92 € · Metal Gear Solid: Master Collection Volume 2 – Day One Edition - PS5"
-  },
-  {
-   "t": 1796081369519,
-   "level": "info",
-   "src": "MediaMarkt",
-   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): 39.9 € · PS5 Metal Gear Solid: Master Collection Volume 2 | MediaMarkt"
-  },
-  {
-   "t": 1796081369519,
-   "level": "warn",
-   "src": "Fnac",
-   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): la tienda ha pedido un captcha; se reintentará en el próximo ciclo"
-  },
-  {
-   "t": 1796081369519,
-   "level": "info",
-   "src": "El Corte Inglés",
-   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): 49.9 € · Metal Gear Solid: Master Collection Vol.2 Day 1 Edition PlayStation 5"
-  },
-  {
-   "t": 1796081369519,
-   "level": "info",
-   "src": "GAME",
-   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): 49.99 € · Metal Gear Solid Master Collection Vol. 2 PS5"
-  },
-  {
-   "t": 1796081369519,
-   "level": "warn",
-   "src": "Impact",
-   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): no encuentro «Metal Gear Solid Master Collection Vol. 2» para PS5 entre 1 resultados"
-  },
-  {
-   "t": 1796081369519,
-   "level": "info",
-   "src": "PS Store",
-   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): 39.99 € · METAL GEAR SOLID: MASTER COLLECTION Vol.2"
-  },
-  {
-   "t": 1796081369521,
-   "level": "ok",
-   "src": "parser",
-   "msg": "Metal Gear Solid Master Collection Vol. 2: 34,99 € → 28,92 € en Amazon · 60.70 s"
-  },
-  {
-   "t": 1796081369521,
-   "level": "ok",
-   "src": "trigger",
-   "msg": "Precio_Actual 28,92 € <= Precio_Objetivo 30,00 € · Metal Gear Solid Master Collection Vol. 2"
-  },
-  {
-   "t": 1796081370614,
-   "level": "err",
-   "src": "discord",
-   "msg": "Discord falló: HTTP 400"
-  },
-  {
-   "t": 1796081413469,
-   "level": "warn",
-   "src": "Instant Gaming",
-   "msg": "Marvel's Wolverine (PS5): no encuentro «Marvel's Wolverine» para PS5"
-  },
-  {
-   "t": 1796081413469,
-   "level": "info",
-   "src": "Eneba",
-   "msg": "Marvel's Wolverine (PS5): 68.98 € · Marvel’s Wolverine (PS5) PSN Key EUROPE"
-  },
   {
    "t": 1796081413469,
    "level": "info",
@@ -2524,6 +2374,156 @@
    "level": "warn",
    "src": "gemini",
    "msg": "Metal Gear Solid Master Collection Vol. 2: reseñas · Cuota de Gemini agotada por ahora; se reintenta en el siguiente ciclo"
+  },
+  {
+   "t": 1796123830166,
+   "level": "info",
+   "src": "cron",
+   "msg": "ciclo #953 · 2 trackers"
+  },
+  {
+   "t": 1796123892885,
+   "level": "warn",
+   "src": "Instant Gaming",
+   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): no encuentro «Metal Gear Solid Master Collection Vol. 2» para PS5"
+  },
+  {
+   "t": 1796123892886,
+   "level": "warn",
+   "src": "Eneba",
+   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): la ficha no tiene precio ahora mismo (sin vendedores o sin stock)"
+  },
+  {
+   "t": 1796123892886,
+   "level": "warn",
+   "src": "Amazon",
+   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): la tienda ha pedido un captcha; se reintentará en el próximo ciclo"
+  },
+  {
+   "t": 1796123892886,
+   "level": "info",
+   "src": "MediaMarkt",
+   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): 40.99 € · PS5 Metal Gear Solid: Master Collection Volume 2 | MediaMarkt"
+  },
+  {
+   "t": 1796123892886,
+   "level": "info",
+   "src": "Fnac",
+   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): 45.9 € · Metal Gear Solid: Master Collection Vol. 2 Day One Edition PS5"
+  },
+  {
+   "t": 1796123892886,
+   "level": "info",
+   "src": "El Corte Inglés",
+   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): 49.9 € · Metal Gear Solid: Master Collection Vol.2 Day 1 Edition PlayStation 5"
+  },
+  {
+   "t": 1796123892886,
+   "level": "info",
+   "src": "GAME",
+   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): 49.99 € · Metal Gear Solid Master Collection Vol. 2 PS5"
+  },
+  {
+   "t": 1796123892886,
+   "level": "warn",
+   "src": "Impact",
+   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): no encuentro «Metal Gear Solid Master Collection Vol. 2» para PS5 entre 1 resultados"
+  },
+  {
+   "t": 1796123892886,
+   "level": "info",
+   "src": "PS Store",
+   "msg": "Metal Gear Solid Master Collection Vol. 2 (PS5): 49.99 € · METAL GEAR SOLID: MASTER COLLECTION Vol.2"
+  },
+  {
+   "t": 1796123892887,
+   "level": "info",
+   "src": "parser",
+   "msg": "Metal Gear Solid Master Collection Vol. 2: sin cambios (40,99 € en MediaMarkt) · 62.71 s"
+  },
+  {
+   "t": 1796123936334,
+   "level": "warn",
+   "src": "Instant Gaming",
+   "msg": "Marvel's Wolverine (PS5): no encuentro «Marvel's Wolverine» para PS5"
+  },
+  {
+   "t": 1796123936334,
+   "level": "info",
+   "src": "Eneba",
+   "msg": "Marvel's Wolverine (PS5): 68.98 € · Marvel’s Wolverine (PS5) PSN Key EUROPE"
+  },
+  {
+   "t": 1796123936334,
+   "level": "warn",
+   "src": "Amazon",
+   "msg": "Marvel's Wolverine (PS5): la tienda ha pedido un captcha; se reintentará en el próximo ciclo"
+  },
+  {
+   "t": 1796123936334,
+   "level": "warn",
+   "src": "MediaMarkt",
+   "msg": "Marvel's Wolverine (PS5): no encuentro el precio en la página (¿es la ficha de un producto?)"
+  },
+  {
+   "t": 1796123936334,
+   "level": "info",
+   "src": "Fnac",
+   "msg": "Marvel's Wolverine (PS5): 54.99 € · Marvel: Lobezno PS5"
+  },
+  {
+   "t": 1796123936334,
+   "level": "info",
+   "src": "El Corte Inglés",
+   "msg": "Marvel's Wolverine (PS5): 54.9 € · Marvel Lobezno PlayStation 5"
+  },
+  {
+   "t": 1796123936334,
+   "level": "info",
+   "src": "GAME",
+   "msg": "Marvel's Wolverine (PS5): 59.95 € · Marvel: Lobezno PS5"
+  },
+  {
+   "t": 1796123936334,
+   "level": "info",
+   "src": "Impact",
+   "msg": "Marvel's Wolverine (PS5): 54.9 € · Marvel Wolverine Lobezno PS5"
+  },
+  {
+   "t": 1796123936334,
+   "level": "info",
+   "src": "PS Store",
+   "msg": "Marvel's Wolverine (PS5): 79.99 € · Marvel: Lobezno"
+  },
+  {
+   "t": 1796123936334,
+   "level": "info",
+   "src": "parser",
+   "msg": "Marvel's Wolverine: sin cambios (54,90 € en El Corte Inglés) · 42.25 s"
+  },
+  {
+   "t": 1796124034716,
+   "level": "warn",
+   "src": "gemini",
+   "msg": "Metal Gear Solid Master Collection Vol. 2: Deal Index · Gemini: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  },
+  {
+   "t": 1796124034717,
+   "level": "ai",
+   "src": "gemini",
+   "msg": "Metal Gear Solid Master Collection Vol. 2: Deal Index 35/100 · esperar bajada (90 %)"
+  },
+  {
+   "t": 1796124057115,
+   "level": "ai",
+   "src": "gemini",
+   "msg": "Marvel's Wolverine: Deal Index 38/100 · esperar bajada (90 %)"
+  },
+  {
+   "t": 1796124072313,
+   "level": "warn",
+   "src": "gemini",
+   "msg": "Metal Gear Solid Master Collection Vol. 2: reseñas · Cuota de Gemini agotada por ahora; se reintenta en el siguiente ciclo"
   }
  ],
  "acciones": [
@@ -2730,8 +2730,8 @@
    "covers": "Keys · búsqueda automática",
    "host": "www.instant-gaming.com",
    "ok": 100,
-   "lat": 23200,
-   "last": 1796120376047,
+   "lat": 15897,
+   "last": 1796123914358,
    "status": "ok",
    "runs": 4
   },
@@ -2741,8 +2741,8 @@
    "covers": "Keys · búsqueda automática",
    "host": "www.eneba.com",
    "ok": 100,
-   "lat": 20694,
-   "last": 1796120354084,
+   "lat": 12622,
+   "last": 1796123898289,
    "status": "ok",
    "runs": 3
   },
@@ -2751,11 +2751,11 @@
    "kind": "navegador",
    "covers": "Búsqueda automática",
    "host": "www.amazon.es",
-   "ok": 0,
-   "lat": 19291,
-   "last": 1796120390496,
+   "ok": 14,
+   "lat": 13776,
+   "last": 1796123933849,
    "status": "warn",
-   "runs": 6
+   "runs": 7
   },
   {
    "name": "MediaMarkt",
@@ -2763,8 +2763,8 @@
    "covers": "Búsqueda automática",
    "host": "www.mediamarkt.es",
    "ok": 100,
-   "lat": 28294,
-   "last": 1796120395364,
+   "lat": 21738,
+   "last": 1796123936320,
    "status": "ok",
    "runs": 4
   },
@@ -2774,8 +2774,8 @@
    "covers": "Búsqueda automática",
    "host": "www.fnac.es",
    "ok": 75,
-   "lat": 25257,
-   "last": 1796120368670,
+   "lat": 19183,
+   "last": 1796123912708,
    "status": "ok",
    "runs": 4
   },
@@ -2785,8 +2785,8 @@
    "covers": "Búsqueda automática",
    "host": "www.elcorteingles.es",
    "ok": 100,
-   "lat": 40417,
-   "last": 1796120371151,
+   "lat": 31389,
+   "last": 1796123916484,
    "status": "ok",
    "runs": 2
   },
@@ -2796,8 +2796,8 @@
    "covers": "Búsqueda automática",
    "host": "www.game.es",
    "ok": 100,
-   "lat": 798,
-   "last": 1796120350996,
+   "lat": 870,
+   "last": 1796123894863,
    "status": "ok",
    "runs": 2
   },
@@ -2807,8 +2807,8 @@
    "covers": "Búsqueda automática",
    "host": "impactgame.es",
    "ok": 100,
-   "lat": 2318,
-   "last": 1796120351604,
+   "lat": 2451,
+   "last": 1796123895559,
    "status": "ok",
    "runs": 3
   },
@@ -2829,8 +2829,8 @@
    "covers": "Ofertas de la comunidad",
    "host": "www.chollometro.com",
    "ok": 100,
-   "lat": 682,
-   "last": 1796120350998,
+   "lat": 556,
+   "last": 1796123894908,
    "status": "ok",
    "runs": 4
   },
@@ -2850,18 +2850,18 @@
   "running": true,
   "busy": false,
   "intervalMin": 60,
-  "cycles": 952,
-  "requests": 44139,
-  "lastRun": 1796120531335,
+  "cycles": 953,
+  "requests": 44181,
+  "lastRun": 1796124072314,
   "lastAction": "ciclo"
  },
  "version": "github",
  "ai": {
   "on": true,
   "model": "gemini-3.8-flash",
-  "lastRun": 1796120395376,
-  "ok": 0,
-  "failed": 3,
-  "error": "Cuota de Gemini agotada por ahora; se reintenta en el siguiente ciclo"
+  "lastRun": 1796123936335,
+  "ok": 1,
+  "failed": 2,
+  "error": null
  }
 }
